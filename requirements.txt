@@ -1,0 +1,21 @@
+# Web framework
+fastapi[all]
+python-multipart
+
+# Document parsing
+pypdf
+
+# Embeddings & vector search
+sentence-transformers
+faiss-cpu
+scikit-learn
+
+# Orchestration
+langgraph
+
+# LLM Clients
+groq
+
+# Utils
+numpy
+python-dotenv

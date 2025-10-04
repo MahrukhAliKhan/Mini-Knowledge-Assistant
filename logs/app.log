@@ -1,0 +1,106 @@
+2025-10-04 14:21:35,934 - __main__ - INFO - Logging configured successfully
+2025-10-04 14:21:35,934 - __main__ - WARNING - GROQ_API_KEY not set. Chat functionality will be limited.
+2025-10-04 14:21:35,934 - __main__ - INFO - To set it: export GROQ_API_KEY=<PASETE_API_KEY HERE>
+2025-10-04 14:21:35,934 - __main__ - INFO - Starting FastAPI server on 0.0.0.0:8000
+2025-10-04 14:21:35,934 - __main__ - INFO - Log level: info
+2025-10-04 14:21:35,935 - __main__ - INFO - Access the API at: http://localhost:8000
+2025-10-04 14:21:35,935 - __main__ - INFO - API documentation at: http://localhost:8000/docs
+2025-10-04 14:21:48,052 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-10-04 14:21:48,119 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-10-04 14:21:48,200 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-04 14:21:48,200 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-04 14:21:53,097 - src.app - INFO - Building LangGraph workflow...
+2025-10-04 14:21:53,118 - src.app - INFO - LangGraph workflow built successfully
+2025-10-04 14:21:53,130 - src.app - INFO - [START] Starting Mini Knowledge Assistant API...
+2025-10-04 14:21:53,130 - src.app - INFO - FastAPI application initialized successfully
+2025-10-04 14:22:06,753 - src.app - INFO - Root endpoint accessed
+2025-10-04 14:22:08,794 - src.app - INFO - Starting upload of file: sample_document.txt
+2025-10-04 14:22:08,795 - src.app - INFO - Processing text file...
+2025-10-04 14:22:08,795 - src.app - INFO - Created 3 chunks from content
+2025-10-04 14:22:08,949 - src.app - INFO - Successfully indexed 3 chunks for file: sample_document.txt
+2025-10-04 14:22:12,985 - src.app - INFO - Chat request received - Session: test_session_001, Question: What are the key features of this system?...
+2025-10-04 14:22:12,985 - src.app - WARNING - No documents indexed, returning fallback response
+2025-10-04 14:22:32,103 - src.app - INFO - Root endpoint accessed
+2025-10-04 14:22:34,137 - src.app - INFO - Starting upload of file: sample_document.txt
+2025-10-04 14:22:34,137 - src.app - INFO - Processing text file...
+2025-10-04 14:22:34,138 - src.app - INFO - Created 3 chunks from content
+2025-10-04 14:22:34,282 - src.app - INFO - Successfully indexed 3 chunks for file: sample_document.txt
+2025-10-04 14:22:38,302 - src.app - INFO - Chat request received - Session: test_session_001, Question: What are the key features of this system?...
+2025-10-04 14:22:38,303 - src.app - WARNING - No documents indexed, returning fallback response
+2025-10-04 14:23:26,511 - src.app - INFO - Root endpoint accessed
+2025-10-04 14:23:28,540 - src.app - INFO - Starting upload of file: sample_document.txt
+2025-10-04 14:23:28,540 - src.app - INFO - Processing text file...
+2025-10-04 14:23:28,540 - src.app - INFO - Created 3 chunks from content
+2025-10-04 14:23:28,683 - src.app - INFO - Successfully indexed 3 chunks for file: sample_document.txt
+2025-10-04 14:23:32,722 - src.app - INFO - Chat request received - Session: test_session_001, Question: What are the key features of this system?...
+2025-10-04 14:23:32,722 - src.app - WARNING - No documents indexed, returning fallback response
+2025-10-04 14:24:00,189 - __main__ - INFO - Logging configured successfully
+2025-10-04 14:24:00,190 - __main__ - WARNING - GROQ_API_KEY not set. Chat functionality will be limited.
+2025-10-04 14:24:00,190 - __main__ - INFO - To set it: export GROQ_API_KEY=<PASETE_API_KEY HERE>
+2025-10-04 14:24:00,190 - __main__ - INFO - Starting FastAPI server on 0.0.0.0:8000
+2025-10-04 14:24:00,190 - __main__ - INFO - Log level: info
+2025-10-04 14:24:00,190 - __main__ - INFO - Access the API at: http://localhost:8000
+2025-10-04 14:24:00,190 - __main__ - INFO - API documentation at: http://localhost:8000/docs
+2025-10-04 14:24:13,879 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-10-04 14:24:13,906 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-10-04 14:24:14,018 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-04 14:24:14,018 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-04 14:24:16,189 - __main__ - INFO - Logging configured successfully
+2025-10-04 14:24:16,189 - __main__ - WARNING - GROQ_API_KEY not set. Chat functionality will be limited.
+2025-10-04 14:24:16,189 - __main__ - INFO - To set it: export GROQ_API_KEY=<PASETE_API_KEY HERE>
+2025-10-04 14:24:16,189 - __main__ - INFO - Starting FastAPI server on 0.0.0.0:8000
+2025-10-04 14:24:16,189 - __main__ - INFO - Log level: info
+2025-10-04 14:24:16,190 - __main__ - INFO - Access the API at: http://localhost:8000
+2025-10-04 14:24:16,190 - __main__ - INFO - API documentation at: http://localhost:8000/docs
+2025-10-04 14:24:18,954 - src.app - INFO - Building LangGraph workflow...
+2025-10-04 14:24:18,959 - src.app - INFO - LangGraph workflow built successfully
+2025-10-04 14:24:18,970 - src.app - INFO - [START] Starting Mini Knowledge Assistant API...
+2025-10-04 14:24:18,970 - src.app - INFO - FastAPI application initialized successfully
+2025-10-04 14:24:26,654 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-10-04 14:24:26,689 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-10-04 14:24:26,804 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-04 14:24:26,804 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-04 14:24:30,829 - src.app - INFO - Building LangGraph workflow...
+2025-10-04 14:24:30,834 - src.app - INFO - LangGraph workflow built successfully
+2025-10-04 14:24:30,839 - src.app - INFO - [START] Starting Mini Knowledge Assistant API...
+2025-10-04 14:24:30,839 - src.app - INFO - FastAPI application initialized successfully
+2025-10-04 14:24:30,840 - src.app - INFO - [STOP] Shutting down Mini Knowledge Assistant API...
+2025-10-04 14:24:46,928 - __main__ - INFO - Logging configured successfully
+2025-10-04 14:24:46,928 - __main__ - WARNING - GROQ_API_KEY not set. Chat functionality will be limited.
+2025-10-04 14:24:46,928 - __main__ - INFO - To set it: export GROQ_API_KEY=<PASETE_API_KEY HERE>
+2025-10-04 14:24:46,928 - __main__ - INFO - Starting FastAPI server on 0.0.0.0:8000
+2025-10-04 14:24:46,928 - __main__ - INFO - Log level: info
+2025-10-04 14:24:46,928 - __main__ - INFO - Access the API at: http://localhost:8000
+2025-10-04 14:24:46,928 - __main__ - INFO - API documentation at: http://localhost:8000/docs
+2025-10-04 14:24:57,055 - faiss.loader - INFO - Loading faiss with AVX2 support.
+2025-10-04 14:24:57,078 - faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
+2025-10-04 14:24:57,171 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-04 14:24:57,171 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-04 14:25:01,654 - src.app - INFO - Building LangGraph workflow...
+2025-10-04 14:25:01,683 - src.app - INFO - LangGraph workflow built successfully
+2025-10-04 14:25:01,689 - src.app - INFO - [START] Starting Mini Knowledge Assistant API...
+2025-10-04 14:25:01,689 - src.app - INFO - FastAPI application initialized successfully
+2025-10-04 14:25:11,663 - src.app - INFO - Root endpoint accessed
+2025-10-04 14:25:13,717 - src.app - INFO - Starting upload of file: sample_document.txt
+2025-10-04 14:25:13,718 - src.app - INFO - Processing text file...
+2025-10-04 14:25:13,718 - src.app - INFO - Created 3 chunks from content
+2025-10-04 14:25:13,837 - src.app - INFO - Successfully indexed 3 chunks for file: sample_document.txt
+2025-10-04 14:25:17,884 - src.app - INFO - Chat request received - Session: test_session_001, Question: What are the key features of this system?...
+2025-10-04 14:25:17,884 - src.app - INFO - Invoking LangGraph workflow...
+2025-10-04 14:25:17,889 - src.langgraph_flow - INFO - Retrieval node processing question: ...
+2025-10-04 14:25:17,920 - src.langgraph_flow - INFO - Retrieved 5 documents
+2025-10-04 14:25:17,921 - src.langgraph_flow - WARNING - No documents retrieved, using fallback response
+2025-10-04 14:25:17,921 - src.app - INFO - LangGraph workflow completed
+2025-10-04 14:25:17,921 - src.app - WARNING - Unexpected pipeline output format
+2025-10-04 14:25:45,925 - src.app - INFO - Root endpoint accessed
+2025-10-04 14:25:47,971 - src.app - INFO - Starting upload of file: sample_document.txt
+2025-10-04 14:25:47,972 - src.app - INFO - Processing text file...
+2025-10-04 14:25:47,972 - src.app - INFO - Created 3 chunks from content
+2025-10-04 14:25:48,043 - src.app - INFO - Successfully indexed 3 chunks for file: sample_document.txt
+2025-10-04 14:25:52,105 - src.app - INFO - Chat request received - Session: test_session_001, Question: What are the key features of this system?...
+2025-10-04 14:25:52,105 - src.app - INFO - Invoking LangGraph workflow...
+2025-10-04 14:25:52,120 - src.langgraph_flow - INFO - Retrieval node processing question: ...
+2025-10-04 14:25:52,137 - src.langgraph_flow - INFO - Retrieved 5 documents
+2025-10-04 14:25:52,138 - src.langgraph_flow - WARNING - No documents retrieved, using fallback response
+2025-10-04 14:25:52,138 - src.app - INFO - LangGraph workflow completed
+2025-10-04 14:25:52,138 - src.app - WARNING - Unexpected pipeline output format

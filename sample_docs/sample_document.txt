@@ -1,0 +1,26 @@
+Dynafy Technologies Assessment
+
+This is a sample document for testing the RAG (Retrieval-Augmented Generation) system.
+
+Key Features:
+- Document upload and indexing
+- Vector-based similarity search using FAISS
+- LangGraph workflow orchestration
+- Groq LLM integration for answer generation
+- Session management for conversation history
+
+Technical Stack:
+- FastAPI for REST API endpoints
+- SentenceTransformers for text embeddings
+- FAISS for vector similarity search
+- LangGraph for workflow management
+- Groq for LLM inference
+
+The system allows users to:
+1. Upload PDF or text documents
+2. Ask questions about the uploaded content
+3. Receive contextual answers based on document content
+4. Maintain conversation history per session
+
+This is a comprehensive knowledge assistant that can help users find information from their uploaded documents quickly and accurately.
+
